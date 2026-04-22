@@ -1,0 +1,6 @@
+file=open("attendance.txt","a+")
+file.write("\nthe is append line")
+file.seek(0)
+content=file.write("this is new line")
+print(content)
+file.close()
